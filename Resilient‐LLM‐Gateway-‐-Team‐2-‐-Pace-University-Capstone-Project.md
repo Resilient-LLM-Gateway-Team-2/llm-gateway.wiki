@@ -59,5 +59,5 @@ PostgreSQL (Usage Tracking) + Redis (Caching)
 - Nisarga Vishwamanjuswamy – Project Manager & Developer
 - Prachi Budhrani – Data & Observability Engineer & Developer
 - Diya Farakte – Business Analyst & Developer
-- Pramodh Kumar Reddy – LLM Integration Engineer & Developer
+- Pramod Kumar Reddy Parvath Reddy– LLM Integration Engineer & Developer
 - Rohan Brahmbhatt – Performance Engineer & Developer
