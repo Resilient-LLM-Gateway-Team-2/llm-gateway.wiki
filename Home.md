@@ -1,5 +1,6 @@
 📘 Resilient LLM Gateway – Team 2
 Pace University – CS691 Capstone Project – Spring 2026
+
 🚀 Project Overview
 
 The Resilient LLM Gateway is a production-grade, unified REST API middleware designed to sit in front of multiple Large Language Model providers such as OpenAI and Anthropic.
@@ -54,10 +55,21 @@ Download Sprint 0 Slides (PowerPoint)
 Sprint Burndown Charts
 
 Deliverable 1 Completed Tasks
+## CS691 – Spring 2026 Deliverables  
+### Presentations (Sprint Reviews)
+
+Watch Deliverable 1 Presentation Video (Sprint 0)
+
+1a. [View Deliverable 1 Slides (PDF)](https://github.com/Resilient-LLM-Gateway-Team-2/llm-gateway/blob/main/docs/Team-2_Sprint-0_Resilient%20LLM%20Gateway%20API%20Platform.pdf?raw=true)
+
+1b. [Download Deliverable 1 Slides (PowerPoint)](https://github.com/Resilient-LLM-Gateway-Team-2/llm-gateway/blob/main/docs/Team-2_Sprint-0_Resilient%20LLM%20Gateway%20API%20Platform.pptx?raw=true)
+
+---
+
 
 Team Working Agreement
 
-Download Team Working Agreement (DOCX)
+[Download Team Working Agreement (DOCX)](https://github.com/Resilient-LLM-Gateway-Team-2/llm-gateway/blob/main/docs/Team_Working_Agreement.docx?raw=true)
 
 👤 Product Personas
 Persona 1 – Backend / Platform Engineer
