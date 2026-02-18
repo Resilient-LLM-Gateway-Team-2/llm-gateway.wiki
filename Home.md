@@ -30,25 +30,23 @@ Workflow:
 Client Application
         │
         ▼
-1️⃣ API Layer (FastAPI)
+FastAPI Gateway Layer
         │
         ▼
-2️⃣ Authentication & Rate Limiting (Redis)
+Authentication & Rate Limiting (Redis)
         │
         ▼
-3️⃣ Routing & Policy Engine
+Routing & Policy Engine
         │
         ▼
-4️⃣ Provider Adapter Layer
+Provider Adapter Layer
         │
         ▼
-5️⃣ LLM Provider (OpenAI / Anthropic)
+LLM Providers (OpenAI / Anthropic)
         │
         ▼
-6️⃣ Token Logging & Cost Tracking (PostgreSQL)
-        │
-        ▼
-7️⃣ Response Returned to Client
+PostgreSQL (Token & Cost Tracking)
+
 
 
 🛠 Languages & Tools
