@@ -27,19 +27,29 @@ Our implementation follows a modular middleware architecture using the Adapter P
 
 Workflow:
 
-Requests authenticated via API keys
+Client Application
+        │
+        ▼
+1️⃣ API Layer (FastAPI)
+        │
+        ▼
+2️⃣ Authentication & Rate Limiting (Redis)
+        │
+        ▼
+3️⃣ Routing & Policy Engine
+        │
+        ▼
+4️⃣ Provider Adapter Layer
+        │
+        ▼
+5️⃣ LLM Provider (OpenAI / Anthropic)
+        │
+        ▼
+6️⃣ Token Logging & Cost Tracking (PostgreSQL)
+        │
+        ▼
+7️⃣ Response Returned to Client
 
-Rate limits enforced using Redis
-
-Routing engine selects optimal provider
-
-Retry and failover logic ensures reliability
-
-Token usage logged in PostgreSQL
-
-Caching reduces repeated token consumption
-
-This ensures high availability and operational cost efficiency.
 
 🛠 Languages & Tools
 <p> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="60"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="60"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="60"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" width="60"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="60"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="60"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlalchemy/sqlalchemy-original.svg" width="60"> </p>
