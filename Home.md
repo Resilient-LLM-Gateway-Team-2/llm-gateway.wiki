@@ -46,14 +46,6 @@ This ensures high availability and operational cost efficiency.
 📂 CS691 – Spring 2026 Deliverables
 🎥 Sprint 0 Presentation
 
-View Sprint 0 Slides (PDF)
-
-Download Sprint 0 Slides (PowerPoint)
-
-📊 Sprint Artifacts
-
-Sprint Burndown Charts
-
 Deliverable 1 Completed Tasks
 ## CS691 – Spring 2026 Deliverables  
 ### Presentations (Sprint Reviews)
