@@ -1,63 +1,73 @@
-# Resilient LLM Gateway – Team 2
+📘 Resilient LLM Gateway – Team 2
 Pace University – CS691 Capstone Project – Spring 2026
+🚀 Project Overview
 
-## Project Overview
-The Resilient LLM Gateway is a production-grade middleware platform that provides a unified REST API in front of multiple Large Language Model providers such as OpenAI and Anthropic.
+The Resilient LLM Gateway is a production-grade, unified REST API middleware designed to sit in front of multiple Large Language Model providers such as OpenAI and Anthropic.
 
-The gateway ensures:
-- Automatic failover
-- Smart routing
-- Cost tracking
-- Token usage monitoring
-- Rate limiting
-- Redis-based caching
-- Full observability
+The gateway provides resilient infrastructure by enabling:
 
-Our goal is to treat LLMs as production infrastructure rather than simple API calls.
+Automatic failover between providers
 
----
+Semantic caching via Redis to reduce operational cost
 
-## Problem Statement
-Direct integration with a single LLM provider introduces:
-- Vendor lock-in
-- Outage risks
-- Unpredictable costs
-- Lack of visibility
-- Scalability challenges
+Granular token usage tracking in PostgreSQL
 
-Our gateway solves these issues through centralized orchestration.
+Rate limiting and API key validation
 
----
+Seamless model switching without client-side code changes
 
-## High-Level Architecture
+This project focuses on backend engineering challenges such as smart routing, reliability, governance, and observability.
 
-Client Applications  
-↓  
-LLM Gateway (FastAPI)  
-↓  
-Routing & Policy Engine  
-↓  
-Provider Adapters (OpenAI / Anthropic)  
-↓  
-PostgreSQL (Usage Tracking) + Redis (Caching)
+👥 Team Members
+<table width="100%"> <tr> <td align="center" width="33%"> <img src="https://raw.githubusercontent.com/Resilient-LLM-Gateway-Team-2/llm-gateway/main/docs/Nisarga.jpeg" width="180"><br> <b>Nisarga Vishwamanjuswamy</b><br> <i>Project Manager & Developer</i><br> nv86609n@pace.edu </td> <td align="center" width="33%"> <img src="https://raw.githubusercontent.com/Resilient-LLM-Gateway-Team-2/llm-gateway/main/docs/Prachi.jpeg" width="180"><br> <b>Prachi Budhrani</b><br> <i>Data & Observability Engineer & Developer</i><br> pb78229n@pace.edu </td> <td align="center" width="33%"> <img src="https://raw.githubusercontent.com/Resilient-LLM-Gateway-Team-2/llm-gateway/main/docs/Diya.jpeg" width="180"><br> <b>Diya Farakte</b><br> <i>Business Analyst & Developer</i><br> df13729n@pace.edu </td> </tr> <tr> <td align="center"> <img src="https://raw.githubusercontent.com/Resilient-LLM-Gateway-Team-2/llm-gateway/main/docs/Pramodh.jpeg" width="180"><br> <b>Pramodh Kumar Reddy</b><br> <i>LLM Integration Engineer & Developer</i><br> pp17587n@pace.edu </td> <td align="center"> <img src="https://raw.githubusercontent.com/Resilient-LLM-Gateway-Team-2/llm-gateway/main/docs/Rohan.jpeg" width="180"><br> <b>Rohan Brahmbhatt</b><br> <i>Performance Engineer & Developer</i><br> rb28301n@pace.edu </td> <td></td> </tr> </table>
+🏗 Project Design
 
----
+Our implementation follows a modular middleware architecture using the Adapter Pattern to abstract different LLM providers.
 
-## Core Features
-- Unified REST Endpoints (/chat, /summarize, /classify)
-- Adapter Pattern for provider abstraction
-- Retry & Failover Mechanism
-- Token Usage Tracking
-- Cost Calculation Engine
-- Redis Semantic Caching
-- Rate Limiting
-- Observability & Logging
+Workflow:
 
----
+Requests authenticated via API keys
 
-## Team Structure
-- Nisarga Vishwamanjuswamy – Project Manager & Developer
-- Prachi Budhrani – Data & Observability Engineer & Developer
-- Diya Farakte – Business Analyst & Developer
-- Pramodh Kumar Reddy – LLM Integration Engineer & Developer
-- Rohan Brahmbhatt – Performance Engineer & Developer
+Rate limits enforced using Redis
+
+Routing engine selects optimal provider
+
+Retry and failover logic ensures reliability
+
+Token usage logged in PostgreSQL
+
+Caching reduces repeated token consumption
+
+This ensures high availability and operational cost efficiency.
+
+🛠 Languages & Tools
+<p> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="60"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="60"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="60"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" width="60"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="60"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="60"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlalchemy/sqlalchemy-original.svg" width="60"> </p>
+📂 CS691 – Spring 2026 Deliverables
+🎥 Sprint 0 Presentation
+
+View Sprint 0 Slides (PDF)
+
+Download Sprint 0 Slides (PowerPoint)
+
+📊 Sprint Artifacts
+
+Sprint Burndown Charts
+
+Deliverable 1 Completed Tasks
+
+Team Working Agreement
+
+Download Team Working Agreement (DOCX)
+
+👤 Product Personas
+Persona 1 – Backend / Platform Engineer
+
+Needs reliable and vendor-agnostic LLM integration without modifying client-side code. Benefits from automatic routing, failover, and structured logging.
+
+Persona 2 – Engineering Manager / Platform Owner
+
+Focused on cost control, governance, and scalability. Uses token tracking, rate limiting, and cost aggregation to manage AI spending.
+
+Persona 3 – AI Product Engineer
+
+Requires flexible experimentation across models without infrastructure overhead. Benefits from standardized APIs and seamless provider switching.
