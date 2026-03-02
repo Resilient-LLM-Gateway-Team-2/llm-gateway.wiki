@@ -72,14 +72,30 @@ Team Working Agreement
 [Download Team Working Agreement (DOCX)](https://github.com/Resilient-LLM-Gateway-Team-2/llm-gateway/blob/main/docs/Team_Working_Agreement.docx?raw=true)
 
 👤 Product Personas
-Persona 1 – Backend / Platform Engineer
+Persona 1: The Backend / Platform Engineer (Reliability Focus)
 
-Needs reliable and vendor-agnostic LLM integration without modifying client-side code. Benefits from automatic routing, failover, and structured logging.
+Goals: Ensure reliable, vendor-agnostic LLM integration without requiring modifications to client-side code.
 
-Persona 2 – Engineering Manager / Platform Owner
+Pain Points: Dealing with inconsistent provider APIs and service downtime that breaks dependent applications.
 
-Focused on cost control, governance, and scalability. Uses token tracking, rate limiting, and cost aggregation to manage AI spending.
+How Resilient LLM Gateway Helps: * Provides Automatic Routing and Failover to switch providers seamlessly when a primary service fails.
+Offers Structured Logging through the Data Layer for deep technical observability.
 
-Persona 3 – AI Product Engineer
+Persona 2: The Engineering Manager / Platform Owner (Governance Focus)
 
-Requires flexible experimentation across models without infrastructure overhead. Benefits from standardized APIs and seamless provider switching.
+Goals: Maintain strict cost control, organizational governance, and infrastructure scalability.
+
+Pain Points: Lack of centralized monitoring for AI spending and the difficulty of enforcing security policies across multiple teams.
+
+How Resilient LLM Gateway Helps: * Implements Token Tracking and Rate Limiting via Redis to manage quotas and prevent budget overruns.
+Uses Cost Aggregation in PostgreSQL to provide a unified view of AI spending across all providers.
+
+
+Persona 3: The AI Product Engineer (Experimentation Focus)
+
+Goals: Conduct flexible experimentation across various models without managing underlying infrastructure overhead.
+
+Pain Points: Time wasted on setting up new environments and adapting code for every new LLM provider or model update.
+
+How Resilient LLM Gateway Helps: * Provides a Standardized REST API so developers can switch between models like OpenAI and Gemini with a simple configuration change.
+Leverages Semantic Caching to speed up iterative testing and reduce the costs of repetitive experimental prompts.
