@@ -99,3 +99,6 @@ Pain Points: Time wasted on setting up new environments and adapting code for ev
 
 How Resilient LLM Gateway Helps: * Provides a Standardized REST API so developers can switch between models like OpenAI and Gemini with a simple configuration change.
 Leverages Semantic Caching to speed up iterative testing and reduce the costs of repetitive experimental prompts.
+
+Sprint Burndown Charts and Completed Tasks
+1. [Sprint 0.pdf](https://github.com/user-attachments/files/25756572/Sprint.0.pdf)
