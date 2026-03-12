@@ -52,11 +52,12 @@ PostgreSQL (Token & Cost Tracking)
 🛠 Languages & Tools
 <p> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="60"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="60"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="60"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" width="60"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="60"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="60"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlalchemy/sqlalchemy-original.svg" width="60"> </p>
 📂 CS691 – Spring 2026 Deliverables
-🎥 Sprint 0 Presentation
 
-Deliverable 1 Completed Tasks
-## CS691 – Spring 2026 Deliverables  
-### Presentations (Sprint Reviews)
+---
+
+# 🎥 Sprint 0 Presentation
+
+### Deliverable 1 Completed Tasks
 
 Watch Deliverable 1 Presentation Video (Sprint 0)
 
@@ -64,20 +65,37 @@ Watch Deliverable 1 Presentation Video (Sprint 0)
 
 1b. [Download Deliverable 1 Slides (PowerPoint)](https://github.com/Resilient-LLM-Gateway-Team-2/llm-gateway/blob/main/docs/Team-2_Sprint-0_Resilient%20LLM%20Gateway%20API%20Platform.pptx?raw=true)
 
+---
 
-🎥 Sprint 1 Presentation
+# 🎥 Sprint 1 Presentation
 
-Deliverable 2 Completed Tasks
-## CS691 – Spring 2026 Deliverables  
-### Presentations (Sprint Reviews)
+### Deliverable 2 Completed Tasks
 
 Watch Deliverable 2 Presentation Video (Sprint 1)
 
-1a. [View Deliverable 2 Slides (PDF)](https://github.com/Resilient-LLM-Gateway-Team-2/llm-gateway/blob/main/docs/Deliverable-1_Team-2.pdf?raw=true)
+2a. [View Deliverable 2 Slides (PDF)](https://github.com/Resilient-LLM-Gateway-Team-2/llm-gateway/blob/main/docs/Deliverable-1_Team-2.pdf?raw=true)
 
-1b. [Download Deliverable 2 Slides (PowerPoint)](https://github.com/Resilient-LLM-Gateway-Team-2/llm-gateway/blob/main/docs/Team-2_Sprint-0_Resilient%20LLM%20Gateway%20API%20Platform.pptx?raw=true)
+2b. [Download Deliverable 2 Slides (PowerPoint)](https://github.com/Resilient-LLM-Gateway-Team-2/llm-gateway/blob/main/docs/Deliverable-1_Team-2.pptx?raw=true)
 
 ---
+
+# ⚙️ Sprint 1 Summary
+
+The goal of Sprint 1 was to build the **core infrastructure of the Resilient LLM Gateway** and enable reliable routing between multiple LLM providers.
+
+### Features Implemented
+
+• FastAPI Gateway with `/chat` endpoint  
+• Provider routing engine for LLM selection  
+• Automatic failover between providers  
+• Redis caching for repeated prompts  
+• PostgreSQL request logging and observability  
+
+### Failover Routing
+
+OpenAI → Gemini → MockProvider
+
+
 Team Working Agreement
 
 [Download Team Working Agreement (DOCX)](https://github.com/Resilient-LLM-Gateway-Team-2/llm-gateway/blob/main/docs/Team_Working_Agreement.docx?raw=true)
