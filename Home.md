@@ -96,6 +96,41 @@ The goal of Sprint 1 was to build the **core infrastructure of the Resilient LLM
 OpenAI → Gemini → MockProvider
 
 
+If the primary provider fails, the gateway automatically routes the request to the next available provider.
+
+### Cache Strategy
+
+Redis stores responses for repeated prompts to reduce latency and cost.
+
+Average cached response time: **~2ms**
+
+---
+
+# 📊 Sprint Metrics
+
+| Metric | Value |
+|------|------|
+| Committed Story Points | 32 |
+| Completed Story Points | 32 |
+| Sprint Completion | 100% |
+
+The team successfully completed all committed tasks for Sprint 1.
+
+---
+
+# 🖥 Sprint 1 Demo
+
+The Sprint 1 demo demonstrates the **working LLM Gateway system**.
+
+### Demo Workflow
+
+1. Open the gateway dashboard  
+   `http://localhost:8000`
+
+2. Send a prompt using `/chat`
+
+3. Observe provider routing
+
 Team Working Agreement
 
 [Download Team Working Agreement (DOCX)](https://github.com/Resilient-LLM-Gateway-Team-2/llm-gateway/blob/main/docs/Team_Working_Agreement.docx?raw=true)
