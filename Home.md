@@ -66,7 +66,19 @@ Watch Deliverable 1 Presentation Video (Sprint 0)
 
 ---
 
+🎥 Sprint 1 Presentation
 
+Deliverable 2 Completed Tasks
+## CS691 – Spring 2026 Deliverables  
+### Presentations (Sprint Reviews)
+
+Watch Deliverable 2 Presentation Video (Sprint 1)
+
+1a. [View Deliverable 2 Slides (PDF)](https://github.com/Resilient-LLM-Gateway-Team-2/llm-gateway/blob/main/docs/Deliverable-1_Team-2.pdf?raw=true)
+
+1b. [Download Deliverable 2 Slides (PowerPoint)](https://github.com/Resilient-LLM-Gateway-Team-2/llm-gateway/blob/main/docs/Team-2_Sprint-0_Resilient%20LLM%20Gateway%20API%20Platform.pptx?raw=true)
+
+---
 Team Working Agreement
 
 [Download Team Working Agreement (DOCX)](https://github.com/Resilient-LLM-Gateway-Team-2/llm-gateway/blob/main/docs/Team_Working_Agreement.docx?raw=true)
@@ -102,3 +114,4 @@ Leverages Semantic Caching to speed up iterative testing and reduce the costs of
 
 **Sprint Burndown Charts and Completed Tasks**
 1. [Sprint 0 Completed Tasks](https://github.com/user-attachments/files/25756572/Sprint.0.pdf)
+2. [Sprint 1 Completed Tasks](https://github.com/user-attachments/files/25756572/Sprint.1.pdf)
