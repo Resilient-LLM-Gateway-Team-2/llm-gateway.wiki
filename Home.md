@@ -110,8 +110,8 @@ Average cached response time: **~2ms**
 
 | Metric | Value |
 |------|------|
-| Committed Story Points | 32 |
-| Completed Story Points | 32 |
+| Committed Story Points | 24 |
+| Completed Story Points | 24 |
 | Sprint Completion | 100% |
 
 The team successfully completed all committed tasks for Sprint 1.
