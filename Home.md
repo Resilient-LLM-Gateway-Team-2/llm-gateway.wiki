@@ -64,7 +64,6 @@ Watch Deliverable 1 Presentation Video (Sprint 0)
 
 1b. [Download Deliverable 1 Slides (PowerPoint)](https://github.com/Resilient-LLM-Gateway-Team-2/llm-gateway/blob/main/docs/Team-2_Sprint-0_Resilient%20LLM%20Gateway%20API%20Platform.pptx?raw=true)
 
----
 
 🎥 Sprint 1 Presentation
 
