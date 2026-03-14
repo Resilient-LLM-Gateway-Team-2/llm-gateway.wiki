@@ -183,8 +183,11 @@ How Resilient LLM Gateway Helps: * Provides a Standardized REST API so developer
 Leverages Semantic Caching to speed up iterative testing and reduce the costs of repetitive experimental prompts.
 
 **Sprint Burndown Charts and Completed Tasks**
+
 1. [Sprint 0 Completed Tasks](https://github.com/user-attachments/files/25756572/Sprint.0.pdf)
 2. [Sprint 1 Completed Tasks](https://github.com/user-attachments/files/25756572/Sprint.1.pdf)
+
+---
 
 ### 📉 Sprint 1 Burndown Chart
 
