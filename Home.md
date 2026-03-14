@@ -73,9 +73,9 @@ Watch Deliverable 1 Presentation Video (Sprint 0)
 
 Watch Deliverable 2 Presentation Video (Sprint 1)
 
-2a. [View Deliverable 2 Slides (PDF)](https://github.com/Resilient-LLM-Gateway-Team-2/llm-gateway/blob/main/docs/Deliverable-1_Team-2.pdf?raw=true)
+2a. [View Deliverable 2 Slides (PDF)](https://github.com/Resilient-LLM-Gateway-Team-2/llm-gateway/blob/main/docs/Team-2_Sprint-1_Resilient%20LLM%20Gateway%20API%20Platform.pdf?raw=true)
 
-2b. [Download Deliverable 2 Slides (PowerPoint)](https://github.com/Resilient-LLM-Gateway-Team-2/llm-gateway/blob/main/docs/Deliverable-1_Team-2.pptx?raw=true)
+2b. [Download Deliverable 2 Slides (PowerPoint)](https://github.com/Resilient-LLM-Gateway-Team-2/llm-gateway/blob/main/docs/Team-2_Sprint-1_Resilient%20LLM%20Gateway%20API%20Platform.pptx?raw=true)
 
 ---
 
