@@ -131,6 +131,24 @@ The Sprint 1 demo demonstrates the **working LLM Gateway system**.
 
 3. Observe provider routing
 
+---
+
+### Demo Screenshots
+
+Below are screenshots from the Sprint 1 demo showing the gateway processing requests and returning responses.
+
+#### Gateway Dashboard
+
+![Gateway Dashboard](https://raw.githubusercontent.com/Resilient-LLM-Gateway-Team-2/llm-gateway/main/sprint-1-ss1.jpeg)
+
+#### LLM Response Example
+
+![LLM Response](https://raw.githubusercontent.com/Resilient-LLM-Gateway-Team-2/llm-gateway/main/sprint-1-ss2.jpeg)
+
+---
+
+These screenshots demonstrate the successful execution of the LLM Gateway, including request routing and response generation through the unified `/chat` API endpoint.
+
 Team Working Agreement
 
 [Download Team Working Agreement (DOCX)](https://github.com/Resilient-LLM-Gateway-Team-2/llm-gateway/blob/main/docs/Team_Working_Agreement.docx?raw=true)
