@@ -185,3 +185,18 @@ Leverages Semantic Caching to speed up iterative testing and reduce the costs of
 **Sprint Burndown Charts and Completed Tasks**
 1. [Sprint 0 Completed Tasks](https://github.com/user-attachments/files/25756572/Sprint.0.pdf)
 2. [Sprint 1 Completed Tasks](https://github.com/user-attachments/files/25756572/Sprint.1.pdf)
+
+### 📉 Sprint 1 Burndown Chart
+
+The burndown chart below shows the team's progress during Sprint 1.  
+It tracks the remaining story points over time and illustrates how tasks were completed throughout the sprint.
+
+![Sprint 1 Burndown Chart](https://raw.githubusercontent.com/Resilient-LLM-Gateway-Team-2/llm-gateway/main/sprint-1-burndown.jpeg)
+
+**Sprint 1 Summary**
+
+• Total Story Points Committed: **24**  
+• Story Points Completed: **24**  
+• Sprint Completion Rate: **100%**
+
+The chart demonstrates consistent progress across the sprint and confirms that all planned tasks were successfully completed by the end of the iteration.
