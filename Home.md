@@ -50,43 +50,7 @@ This project focuses on backend engineering challenges such as smart routing, re
 
 ## 👥 Team Members
 
-<table width="100%">
-  <tr>
-    <td align="center" width="33%">
-      <img src="https://raw.githubusercontent.com/Resilient-LLM-Gateway-Team-2/llm-gateway/main/docs/Nisarga.jpeg" width="180"><br>
-      <b>Nisarga Vishwamanjuswamy</b><br>
-      <i>Project Manager & Developer</i><br>
-      nv86609n@pace.edu
-    </td>
-    <td align="center" width="33%">
-      <img src="https://raw.githubusercontent.com/Resilient-LLM-Gateway-Team-2/llm-gateway/main/docs/Prachi.jpeg" width="180"><br>
-      <b>Prachi Budhrani</b><br>
-      <i>Data & Observability Engineer & Developer</i><br>
-      pb78229n@pace.edu
-    </td>
-    <td align="center" width="33%">
-      <img src="https://raw.githubusercontent.com/Resilient-LLM-Gateway-Team-2/llm-gateway/main/docs/Diya.jpeg" width="180"><br>
-      <b>Diya Farakte</b><br>
-      <i>Business Analyst & Developer</i><br>
-      df13729n@pace.edu
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="https://raw.githubusercontent.com/Resilient-LLM-Gateway-Team-2/llm-gateway/main/docs/Pramodh.jpeg" width="180"><br>
-      <b>Pramod Kumar Reddy Parvath Reddy</b><br>
-      <i>LLM Integration Engineer & Developer</i><br>
-      pp17587n@pace.edu
-    </td>
-    <td align="center">
-      <img src="https://raw.githubusercontent.com/Resilient-LLM-Gateway-Team-2/llm-gateway/main/docs/Rohan.jpeg" width="180"><br>
-      <b>Rohan Brahmbhatt</b><br>
-      <i>Performance Engineer & Developer</i><br>
-      rb28301n@pace.edu
-    </td>
-    <td></td>
-  </tr>
-</table>
+<table width="100%"> <tr> <td align="center" width="33%"> <img src="https://raw.githubusercontent.com/Resilient-LLM-Gateway-Team-2/llm-gateway/main/docs/Nisarga.jpeg" width="180"><br> <b>Nisarga Vishwamanjuswamy</b><br> <i>Project Manager & Developer</i><br> nv86609n@pace.edu </td> <td align="center" width="33%"> <img src="https://raw.githubusercontent.com/Resilient-LLM-Gateway-Team-2/llm-gateway/main/docs/Prachi.jpeg" width="180"><br> <b>Prachi Budhrani</b><br> <i>Data & Observability Engineer & Developer</i><br> pb78229n@pace.edu </td> <td align="center" width="33%"> <img src="https://raw.githubusercontent.com/Resilient-LLM-Gateway-Team-2/llm-gateway/main/docs/Diya.jpeg" width="180"><br> <b>Diya Farakte</b><br> <i>Business Analyst & Developer</i><br> df13729n@pace.edu </td> </tr> <tr> <td align="center"> <img src="https://raw.githubusercontent.com/Resilient-LLM-Gateway-Team-2/llm-gateway/main/docs/Pramodh.jpeg" width="180"><br> <b>Pramod Kumar Reddy Parvath Reddy</b><br> <i>LLM Integration Engineer & Developer</i><br> pp17587n@pace.edu </td> <td align="center"> <img src="https://raw.githubusercontent.com/Resilient-LLM-Gateway-Team-2/llm-gateway/main/docs/Rohan.jpeg" width="180"><br> <b>Rohan Brahmbhatt</b><br> <i>Performance Engineer & Developer</i><br> rb28301n@pace.edu </td> <td></td> </tr> </table>
 
 ---
 
