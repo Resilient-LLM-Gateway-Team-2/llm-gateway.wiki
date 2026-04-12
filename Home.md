@@ -141,13 +141,12 @@ The Minimum Viable Product (MVP) provides the core functionality needed for a us
 ## 🎥 Sprint 0 Presentation
 
 - [[Download Deliverable 0 Slides (PDF)](https://github.com/Resilient-LLM-Gateway-Team-2/llm-gateway/blob/main/docs/Deliverable-0_Team-2.pdf?raw=true)]
+- [[Please watch our Demonstration video:] (https://youtu.be/KnOwKHAHdTs)]
 ---
 
 ## 🎥 Sprint 1 Presentation
 
 - [[Download Deliverable 1 Slides (PowerPoint)](https://raw.githubusercontent.com/Resilient-LLM-Gateway-Team-2/llm-gateway/main/docs/Deliverable-1_Team-2.pptx)]
-
--- [[Please watch our Demonstration video:] (https://youtu.be/KnOwKHAHdTs)]
 ---
 
 ## 🎥 Sprint 2 Presentation
