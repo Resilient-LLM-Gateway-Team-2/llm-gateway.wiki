@@ -319,7 +319,7 @@ The goal of Sprint 2 was to build **observability, security, and the user-facing
 
 ## 📋 Team Working Agreement
 
-[[Download Team Working Agreement (DOCX)](https://github.com/Resilient-LLM-Gateway-Team-2/llm-gateway/blob/main/docs/Team_Working_Agreement.docx?raw=true)](https://github.com/Resilient-LLM-Gateway-Team-2/llm-gateway/blob/main/docs/Team_Working_Agreement.docx?raw=true)
+[[Download Team Working Agreement (DOCX)](https://github.com/Resilient-LLM-Gateway-Team-2/llm-gateway/blob/main/docs/Team_Working_Agreement.docx?raw=true)]
 
 Key commitments:
 - Work divided equally among members with clear task ownership
