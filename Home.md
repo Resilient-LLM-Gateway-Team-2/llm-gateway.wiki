@@ -333,3 +333,8 @@ Key commitments:
 
 1. [[Sprint 0 Completed Tasks (PDF)](https://github.com/user-attachments/files/25756572/Sprint.0.pdf)](https://github.com/user-attachments/files/25756572/Sprint.0.pdf)
 2. [[Sprint 1 Completed Tasks (PDF)](https://github.com/user-attachments/files/25756572/Sprint.1.pdf)](https://github.com/user-attachments/files/25756572/Sprint.1.pdf)
+
+
+
+1. [Sprint 0 Completed Tasks](https://github.com/user-attachments/files/25756572/Sprint.0.pdf) 
+2. [Sprint 1 Completed Tasks](https://github.com/user-attachments/files/25756572/Sprint.1.pdf)
