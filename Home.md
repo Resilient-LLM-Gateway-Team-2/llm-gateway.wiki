@@ -140,28 +140,17 @@ The Minimum Viable Product (MVP) provides the core functionality needed for a us
 
 ## 🎥 Sprint 0 Presentation
 
-### Deliverable 1 Completed Tasks
-
-- [[View Deliverable 0 Slides (PDF)](https://github.com/Resilient-LLM-Gateway-Team-2/llm-gateway/blob/main/docs/Deliverable-0_Team-2.pdf?raw=true)]
-- [[Download Deliverable 1 Slides (PowerPoint)](https://github.com/Resilient-LLM-Gateway-Team-2/llm-gateway/blob/main/docs/Team-2_Sprint-0_Resilient%20LLM%20Gateway%20API%20Platform.pptx?raw=true)]
-
+- [[Download Deliverable 0 Slides (PDF)](https://github.com/Resilient-LLM-Gateway-Team-2/llm-gateway/blob/main/docs/Deliverable-0_Team-2.pdf?raw=true)]
 ---
 
 ## 🎥 Sprint 1 Presentation
 
-### Deliverable 2 Completed Tasks
-
-- [[View Deliverable 3 Slides (PDF)](https://github.com/Resilient-LLM-Gateway-Team-2/llm-gateway/blob/main/docs/Team-2_Sprint-1_Resilient%20LLM%20Gateway%20API%20Platform.pdf?raw=true)]
-- [[Download Deliverable 3 Slides (PowerPoint)](https://github.com/Resilient-LLM-Gateway-Team-2/llm-gateway/blob/main/docs/Team-2_Sprint-1_Resilient%20LLM%20Gateway%20API%20Platform.pptx?raw=true)]
+- [[Download Deliverable 1 Slides (PowerPoint)](https://github.com/Resilient-LLM-Gateway-Team-2/llm-gateway/blob/main/docs/Deliverable-1_Team-2.pptx?raw=true)]
 ---
 
 ## 🎥 Sprint 2 Presentation
 
-### Deliverable 3 Completed Tasks
-
-- [[View Deliverable 2 Slides (PDF)](https://github.com/Resilient-LLM-Gateway-Team-2/llm-gateway/blob/main/docs/Team-2_Sprint-2_Resilient%20LLM%20Gateway%20API%20Platform.pdf?raw=true)]
-- [[Download Deliverable 2 Slides (PowerPoint)](https://github.com/Resilient-LLM-Gateway-Team-2/llm-gateway/blob/main/docs/Team-2_Sprint-2_Resilient%20LLM%20Gateway%20API%20Platform.pptx?raw=true)]
-
+- [[Download Deliverable 2 Slides (PowerPoint)](https://github.com/Resilient-LLM-Gateway-Team-2/llm-gateway/blob/main/docs/Deliverable-2_Team-2.pptx?raw=true)]
 ---
 
 ## ⚙️ Sprint 1 Summary
