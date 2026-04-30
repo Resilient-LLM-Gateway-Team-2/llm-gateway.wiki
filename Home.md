@@ -145,10 +145,10 @@ The Minimum Viable Product (MVP) provides the core functionality needed for a us
 
 ### Retrospectives
 
-[Sprint 0 Retrospective](url)
-[Sprint 1 Retrospective](url)
-[Sprint 2 Retrospective](url)
-[Sprint 3 Retrospective](url)
+1. [Sprint 0 Retrospective](url)
+2. [Sprint 1 Retrospective](url)
+3. [Sprint 2 Retrospective](url)
+4. [Sprint 3 Retrospective](url)
 
 ### 📋 Team Working Agreement
 
