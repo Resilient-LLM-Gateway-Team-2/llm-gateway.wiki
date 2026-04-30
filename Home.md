@@ -324,8 +324,10 @@ Key commitments:
 
 # Additional Project Artifacts
 
-Product Personas
+## Product Personas
 1. [Persona 1 - Alex Chen](https://github.com/user-attachments/files/27252459/Product.Persona.1.pdf)
 2. [Persona 2 - Anthony Blanc](https://github.com/user-attachments/files/27252580/Product.Persona.2.pdf)
+3. [Persona 3 - Kate Kim](https://github.com/user-attachments/files/27252659/Product.Persona.3.pdf)
+
 
 
