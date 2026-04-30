@@ -326,6 +326,6 @@ Key commitments:
 
 Product Personas
 [Persona 1 - Alex Chen](https://github.com/user-attachments/files/27252459/Product.Persona.1.pdf)
-[Persona 2 - Anthony Blanc](url)
+[Persona 2 - Anthony Blanc](https://github.com/user-attachments/files/27252580/Product.Persona.2.pdf)
 
 
