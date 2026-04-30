@@ -322,13 +322,13 @@ Key commitments:
 ### Application Manuals
 
 #### Installation Manual
-[Installation Manual as PDF](url) | [Installation Manual as Word Document]
+[Installation Manual as PDF](url) | [Installation Manual as Word Document](url)
 
 #### API Documentation
-[API Documentation as PDF](url) | [API Documentation as Word Document]
+[API Documentation as PDF](url) | [API Documentation as Word Document](url)
 
 #### Resilient LLM-Gateway Technical Paper
-[Technical Paper as PDF](url) | [Technical Paper as Word Document]
+[Technical Paper as PDF](url) | [Technical Paper as Word Document](url)
 
 ---
 
