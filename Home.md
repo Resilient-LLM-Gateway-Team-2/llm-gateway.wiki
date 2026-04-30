@@ -325,7 +325,7 @@ Key commitments:
 # Additional Project Artifacts
 
 Product Personas
-[Persona 1 - Alex Chen](https://github.com/user-attachments/files/27252459/Product.Persona.1.pdf)
-[Persona 2 - Anthony Blanc](https://github.com/user-attachments/files/27252580/Product.Persona.2.pdf)
+1. [Persona 1 - Alex Chen](https://github.com/user-attachments/files/27252459/Product.Persona.1.pdf)
+2. [Persona 2 - Anthony Blanc](https://github.com/user-attachments/files/27252580/Product.Persona.2.pdf)
 
 
