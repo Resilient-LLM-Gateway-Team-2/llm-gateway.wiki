@@ -319,3 +319,12 @@ Key commitments:
 1. [Sprint 0 Completed Tasks](https://github.com/user-attachments/files/25756572/Sprint.0.pdf) 
 2. [Sprint 1 Completed Tasks](https://github.com/Resilient-LLM-Gateway-Team-2/llm-gateway/blob/main/docs/Sprint2.pdf?raw=true)
 3. [Sprint 2 Completed Tasks](https://github.com/Resilient-LLM-Gateway-Team-2/llm-gateway/blob/main/docs/Sprint2.pdf?raw=true)
+
+---
+
+# Additional Project Artifacts
+
+Product Personas
+[Persona 1 - Alex Chen](url)
+[Persona 2 - Anthony Blanc](url)
+[Persona 3 - Kate Kim](url)
