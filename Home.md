@@ -65,31 +65,6 @@ PostgreSQL (Token & Cost Tracking)
 
 ---
 
-## 👤 Product Personas
-
-### Persona 1: Backend / Platform Engineer (Reliability Focus)
-**Alex Chen** — Senior Backend / Platform Engineer, Seattle, USA
-
-- **Goals:** Enable vendor-agnostic LLM integration, maintain high reliability, provide a stable API for internal teams, improve monitoring and observability.
-- **Frustrations:** Inconsistent provider APIs, service downtime, difficulty tracking token usage and costs, switching providers requires code changes.
-- **How the Gateway Helps:** Automatic routing & failover, unified API, structured logging, usage tracking, provider abstraction.
-
-### Persona 2: Engineering Manager / Platform Owner (Governance Focus)
-**Anthony Blanc** — Engineering Manager / Platform Owner, Austin, USA
-
-- **Goals:** Maintain strict cost control, ensure secure and governed access, monitor usage across teams, support scalable infrastructure.
-- **Frustrations:** Lack of centralized visibility into AI spending, hard to enforce security policies, risk of unexpected cost spikes.
-- **How the Gateway Helps:** Token tracking & rate limiting (Redis), cost aggregation (PostgreSQL), centralized monitoring, policy enforcement.
-
-### Persona 3: AI Product Engineer (Experimentation Focus)
-**Kate Kim** — AI Product Engineer, San Francisco, USA
-
-- **Goals:** Experiment with multiple LLM models easily, switch models without major code changes, reduce development time, run cost-efficient testing.
-- **Frustrations:** Time wasted setting up new integrations, frequent code changes when switching models, high costs during experimentation.
-- **How the Gateway Helps:** Standardized REST API, easy model switching via configuration, semantic caching, reduced infrastructure work.
-
----
-
 ## 🏛 System Architecture
 
 The system is organized into multiple layers:
