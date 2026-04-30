@@ -329,5 +329,14 @@ Key commitments:
 2. [Persona 2 - Anthony Blanc](https://github.com/user-attachments/files/27252580/Product.Persona.2.pdf)
 3. [Persona 3 - Kate Kim](https://github.com/user-attachments/files/27252659/Product.Persona.3.pdf)
 
+### User Stories
+[View User Stories as PDF](url)
+
+### Acceptance Criteria
+[View Acceptance Criteria as PDF](url)
+
+### Application Test Cases
+[View Test Cases as PDF](url)
+
 
 
