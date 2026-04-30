@@ -120,36 +120,37 @@ The Minimum Viable Product (MVP) provides the core functionality needed for a us
 
 #### Sprint 0 
 
-- [[Download Deliverable 0 Slides (PDF)](https://github.com/Resilient-LLM-Gateway-Team-2/llm-gateway/blob/main/docs/Deliverable-0_Team-2.pdf?raw=true)]
+- [Download Deliverable 0 Slides (PDF)](https://github.com/Resilient-LLM-Gateway-Team-2/llm-gateway/blob/main/docs/Deliverable-0_Team-2.pdf?raw=true)
 - **Demonstration Video URL:** https://youtu.be/KnOwKHAHdTs
 
 #### Sprint 1 
 
-- [[Download Deliverable 1 Slides (PowerPoint)](https://raw.githubusercontent.com/Resilient-LLM-Gateway-Team-2/llm-gateway/main/docs/Deliverable-1_Team-2.pptx)]
+- [Download Deliverable 1 Slides (PowerPoint)](https://raw.githubusercontent.com/Resilient-LLM-Gateway-Team-2/llm-gateway/main/docs/Deliverable-1_Team-2.pptx)
 - **Demonstration Video URL:** https://www.youtube.com/watch?v=9rt1QpemwnU
 
 #### Sprint 2 
 
-- [[Download Deliverable 2 Slides (PowerPoint)](https://github.com/Resilient-LLM-Gateway-Team-2/llm-gateway/blob/main/docs/Deliverable-2_Team-2.pptx?raw=true)]
+- [Download Deliverable 2 Slides (PowerPoint)](https://github.com/Resilient-LLM-Gateway-Team-2/llm-gateway/blob/main/docs/Deliverable-2_Team-2.pptx?raw=true)
 - **Demonstration Video URL:** https://www.youtube.com/watch?v=XrXlZxkVO3g
 
 #### Sprint 3
 
 
-## Sprint Burndown Charts and Completed Tasks
+### Sprint Burndown Charts and Completed Tasks
 
 1. [Sprint 0 Completed Tasks](https://github.com/user-attachments/files/25756572/Sprint.0.pdf) 
 2. [Sprint 1 Completed Tasks](https://github.com/Resilient-LLM-Gateway-Team-2/llm-gateway/blob/main/docs/Sprint2.pdf?raw=true)
 3. [Sprint 2 Completed Tasks](https://github.com/Resilient-LLM-Gateway-Team-2/llm-gateway/blob/main/docs/Sprint2.pdf?raw=true)
+4. [Sprint 3 Completed Tasks](url)
 
-## Retrospectives
+### Retrospectives
 
 [Sprint 0 Retrospective](url)
 [Sprint 1 Retrospective](url)
 [Sprint 2 Retrospective](url)
 [Sprint 3 Retrospective](url)
 
-## 📋 Team Working Agreement
+### 📋 Team Working Agreement
 
 [Team Working Agreement](https://github.com/Resilient-LLM-Gateway-Team-2/llm-gateway/blob/main/docs/Team_Working_Agreement.docx?raw=true)]
 
