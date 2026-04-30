@@ -152,7 +152,7 @@ The Minimum Viable Product (MVP) provides the core functionality needed for a us
 
 ### 📋 Team Working Agreement
 
-[Team Working Agreement](https://github.com/Resilient-LLM-Gateway-Team-2/llm-gateway/blob/main/docs/Team_Working_Agreement.docx?raw=true)]
+[Team Working Agreement as Word Document](https://github.com/Resilient-LLM-Gateway-Team-2/llm-gateway/blob/main/docs/Team_Working_Agreement.docx?raw=true)
 
 ---
 
