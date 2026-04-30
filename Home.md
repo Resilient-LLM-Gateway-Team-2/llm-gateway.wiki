@@ -314,6 +314,24 @@ Key commitments:
 
 ---
 
+## Resilient LLM-Gateway Final Application Artifacts
+
+### Final MVP Demo
+[Watch LLM-Gateway Demo](url) | [Click here to download mp4 file](url)
+
+### Application Manuals
+
+#### Installation Manual
+[Installation Manual as PDF](url) | [Installation Manual as Word Document]
+
+#### API Documentation
+[API Documentation as PDF](url) | [API Documentation as Word Document]
+
+#### Resilient LLM-Gateway Technical Paper
+[Technical Paper as PDF](url) | [Technical Paper as Word Document]
+
+---
+
 ## 📎 Sprint Deliverables
 
 1. [Sprint 0 Completed Tasks](https://github.com/user-attachments/files/25756572/Sprint.0.pdf) 
