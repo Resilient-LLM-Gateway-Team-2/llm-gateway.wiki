@@ -116,201 +116,42 @@ The Minimum Viable Product (MVP) provides the core functionality needed for a us
 
 ## 📂 CS691 – Spring 2026 Deliverables
 
----
+### Presentations (Sprint Reviews)
 
-## 🎥 Sprint 0 Presentation
+#### Sprint 0 
 
 - [[Download Deliverable 0 Slides (PDF)](https://github.com/Resilient-LLM-Gateway-Team-2/llm-gateway/blob/main/docs/Deliverable-0_Team-2.pdf?raw=true)]
 - **Demonstration Video URL:** https://youtu.be/KnOwKHAHdTs
----
 
-## 🎥 Sprint 1 Presentation
+#### Sprint 1 
 
 - [[Download Deliverable 1 Slides (PowerPoint)](https://raw.githubusercontent.com/Resilient-LLM-Gateway-Team-2/llm-gateway/main/docs/Deliverable-1_Team-2.pptx)]
 - **Demonstration Video URL:** https://www.youtube.com/watch?v=9rt1QpemwnU
----
 
-## 🎥 Sprint 2 Presentation
+#### Sprint 2 
 
 - [[Download Deliverable 2 Slides (PowerPoint)](https://github.com/Resilient-LLM-Gateway-Team-2/llm-gateway/blob/main/docs/Deliverable-2_Team-2.pptx?raw=true)]
 - **Demonstration Video URL:** https://www.youtube.com/watch?v=XrXlZxkVO3g
----
 
-## ⚙️ Sprint 1 Summary
-
-The goal of Sprint 1 was to build the **core infrastructure of the Resilient LLM Gateway** and enable reliable routing between multiple LLM providers.
-
-### Features Implemented
-
-- FastAPI Gateway with `/chat` endpoint
-- Provider routing engine for LLM selection
-- Automatic failover between providers
-- Redis caching for repeated prompts
-- PostgreSQL request logging and observability
+#### Sprint 3
 
 
-### Failover Routing
+## Sprint Burndown Charts and Completed Tasks
 
-```
-OpenAI → Gemini → MockProvider
-```
+1. [Sprint 0 Completed Tasks](https://github.com/user-attachments/files/25756572/Sprint.0.pdf) 
+2. [Sprint 1 Completed Tasks](https://github.com/Resilient-LLM-Gateway-Team-2/llm-gateway/blob/main/docs/Sprint2.pdf?raw=true)
+3. [Sprint 2 Completed Tasks](https://github.com/Resilient-LLM-Gateway-Team-2/llm-gateway/blob/main/docs/Sprint2.pdf?raw=true)
 
-If the primary provider fails, the gateway automatically routes the request to the next available provider.
+## Retrospectives
 
-### Cache Strategy
-
-Redis stores responses for repeated prompts to reduce latency and cost.
-Average cached response time: **~2ms**
-
-### 📊 Sprint 1 Metrics
-
-| Metric | Value |
-|--------|-------|
-| Committed Story Points | 24 |
-| Completed Story Points | 24 |
-| Sprint Completion | 100% |
-| Team Velocity | 24 pts/sprint |
-| Sprint Duration | 2 weeks |
-| Blockers Resolved | 2 |
-
-### 📉 Sprint 1 Burndown Chart
-
-![Sprint 1 Burndown Chart](https://raw.githubusercontent.com/Resilient-LLM-Gateway-Team-2/llm-gateway/main/sprint-1-burndown.jpeg)
-
-### 🖥 Sprint 1 Demo Screenshots
-
-#### Gateway Dashboard
-![Gateway Dashboard](https://raw.githubusercontent.com/Resilient-LLM-Gateway-Team-2/llm-gateway/main/sprint-1-ss1.jpeg)
-
-#### LLM Response Example
-![LLM Response](https://raw.githubusercontent.com/Resilient-LLM-Gateway-Team-2/llm-gateway/main/sprint-1-ss2.jpeg)
-
----
-
-## ⚙️ Sprint 2 Summary
-
-The goal of Sprint 2 was to build **observability, security, and the user-facing frontend** on top of the core gateway infrastructure.
-
-### Features Implemented
-
-- PostgreSQL request logging system (provider, latency, status, timestamp)
-- Token usage and cost tracking per request
-- Redis connection and health check endpoint
-- Rate limiting per API key (429 on limit exceeded)
-- Admin login authentication system
-- Frontend chat interface for user interaction
-- Admin dashboard displaying request logs and metrics
-- Enhanced retry mechanism with exponential backoff
-- Improved fallback logic between providers
-- API key storage and validation system
-- Redis caching integration for repeated prompts
-
-### Sprint 2 Backlog
-
-| Story ID | User Story | Owner | Story Points | Acceptance Criteria |
-|----------|-----------|-------|--------------|---------------------|
-| US6 | Implement request logging system in PostgreSQL | Nisarga | 5 | All API requests stored with provider, latency, status, and timestamp |
-| US7 | Implement token usage and cost tracking | Rohan | 5 | Each request logs input/output tokens and estimated cost |
-| US8 | Setup Redis connection and health check | Diya | 3 | Redis connects successfully and health endpoint returns status |
-| US9 | Implement rate limiting per API key using Redis | Prachi | 4 | Requests exceeding limit return 429 error |
-| US10 | Develop admin login authentication system | Pramodh | 4 | Only authorized users can access dashboard |
-| US11 | Build frontend chat interface for user interaction | Diya | 5 | Users can send prompts and receive responses via UI |
-| US12 | Display request logs and metrics on dashboard | Prachi | 4 | Dashboard shows latency, provider, and usage data |
-| US13 | Enhance retry mechanism with backoff strategy | Pramodh | 3 | Failed requests retry automatically with delay |
-| US14 | Improve fallback logic between providers | Rohan | 3 | System switches provider on failure without user interruption |
-| US15 | Implement API key storage and validation system | Nisarga | 4 | Requests without valid API key are rejected |
-| US16 | Integrate caching mechanism for repeated prompts | Prachi | 4 | Repeated prompts return cached response with reduced latency |
-
-### User Story & Acceptance Criteria (Sprint 2)
-
-**User Story:**
-> As a backend/platform engineer, I want the LLM gateway to provide reliable and fault-tolerant access to multiple AI providers so that my applications remain available even if a provider fails.
-
-**Acceptance Criteria:**
-- Given multiple LLM providers are configured, when a request is made, then the gateway routes it to the appropriate provider based on predefined rules.
-- Given the primary provider fails or times out, when the request is processed, then the system automatically retries or switches to a fallback provider.
-- Given a request is processed, when the gateway handles it, then it logs request details, latency, and errors for observability.
-- Given the system is running, when requests are made, then the gateway ensures high availability with minimal downtime.
-- Given multiple providers are available, when switching occurs, then no changes are required on the client-side application.
-
-### 📊 Sprint 2 Metrics
-
-| Metric | Value |
-|--------|-------|
-| Committed Story Points | 44 |
-| Completed Story Points | 44 |
-| Sprint Completion | 100% |
-| Sprint Duration | 2 weeks |
-
-### 🖥 Sprint 2 Demo Screenshots
-
-#### Landing Page
-![Landing Page](https://raw.githubusercontent.com/Resilient-LLM-Gateway-Team-2/llm-gateway/main/sprint-2-ss1.jpeg)
-
-#### Admin Sign-In Page
-[Team-2_Project Description.pdf](https://github.com/user-attachments/files/27251759/Team-2_Project.Description.pdf)
-
-![Admin Sign-In](https://raw.githubusercontent.com/Resilient-LLM-Gateway-Team-2/llm-gateway/main/sprint-2-ss2.jpeg)
-
-#### Admin Dashboard and Chat Window
-![Admin Dashboard](https://raw.githubusercontent.com/Resilient-LLM-Gateway-Team-2/llm-gateway/main/sprint-2-ss3.jpeg)
-
-### 🔄 Sprint 2 Retrospective
-
-**What Went Well:**
-- Team collaboration and communication remained strong throughout the sprint
-- All 10 sprint tasks were completed within the planned timeline
-- Clear task ownership per team member reduced confusion and overlap
-- Daily standups helped surface blockers quickly and keep momentum
-- Sprint goals were met with consistent velocity
-
-**What Could Be Improved:**
-- Some tasks took longer than estimated due to integration complexity
-- Documentation could have been updated more consistently during development
-- More frequent code reviews mid-sprint would have reduced last-minute fixes
-- Better version control discipline needed across branches
-
-**Lessons Learned:**
-- Early planning and clear role assignment directly improves delivery speed
-- Consistent communication prevents last-minute pressure and rework
-- Equal participation across team members strengthens overall project quality
-- Testing and validation should be planned alongside development, not after
-
-**Action Items for Sprint 3:**
-- Define clearer acceptance criteria before sprint begins
-- Schedule mid-sprint internal reviews to catch issues early
-- Improve time estimates by breaking tasks into smaller subtasks
-- Implement stricter GitHub workflow and branch
-[Team-2_Project Description.pdf](https://github.com/user-attachments/files/27251597/Team-2_Project.Description.pdf)
-ing practices
-- Assign a dedicated reviewer for pull requests each week
-
----
-
-## 🖥 Live Demo
-
-**Dashboard URL:** `http://localhost:8000`
-
-### Demo Workflow
-
-1. Open the gateway dashboard in the browser
-2. Send a prompt request using the `/chat` endpoint
-3. Observe the LLM failover routing: `OpenAI → Gemini → MockProvider`
-4. Send the same prompt again
-5. Observe Redis cache hit (~2ms response time)
-6. View request logs and latency metrics recorded in PostgreSQL
-
----
+[Sprint 0 Retrospective](url)
+[Sprint 1 Retrospective](url)
+[Sprint 2 Retrospective](url)
+[Sprint 3 Retrospective](url)
 
 ## 📋 Team Working Agreement
 
-[[Download Team Working Agreement (DOCX)](https://github.com/Resilient-LLM-Gateway-Team-2/llm-gateway/blob/main/docs/Team_Working_Agreement.docx?raw=true)]
-
-Key commitments:
-- Work divided equally among members with clear task ownership
-- Weekly meetings (mandatory unless prior notice given) via WhatsApp / Zoom
-- All deliverables completed at least 24 hours before official submission deadlines
-- Conflicts resolved internally first; escalated to instructor if unresolved
+[Team Working Agreement](https://github.com/Resilient-LLM-Gateway-Team-2/llm-gateway/blob/main/docs/Team_Working_Agreement.docx?raw=true)]
 
 ---
 
@@ -329,14 +170,6 @@ Key commitments:
 
 #### Resilient LLM-Gateway Technical Paper
 [Technical Paper as PDF](url) | [Technical Paper as Word Document](url)
-
----
-
-## 📎 Sprint Deliverables
-
-1. [Sprint 0 Completed Tasks](https://github.com/user-attachments/files/25756572/Sprint.0.pdf) 
-2. [Sprint 1 Completed Tasks](https://github.com/Resilient-LLM-Gateway-Team-2/llm-gateway/blob/main/docs/Sprint2.pdf?raw=true)
-3. [Sprint 2 Completed Tasks](https://github.com/Resilient-LLM-Gateway-Team-2/llm-gateway/blob/main/docs/Sprint2.pdf?raw=true)
 
 ---
 
