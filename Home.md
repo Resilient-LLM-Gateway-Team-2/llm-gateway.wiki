@@ -146,7 +146,7 @@ The Minimum Viable Product (MVP) provides the core functionality needed for a us
 ### Retrospectives
 
 1. [Sprint 0 Retrospective](url)
-2. [Sprint 1 Retrospective](url)
+2. [Sprint 1 Retrospective](https://github.com/user-attachments/files/27260347/Sprint.1.Retrospective.pdf)
 3. [Sprint 2 Retrospective](https://github.com/user-attachments/files/27260203/Sprint.2.Retrospective.pdf)
 4. [Sprint 3 Retrospective](url)
 
