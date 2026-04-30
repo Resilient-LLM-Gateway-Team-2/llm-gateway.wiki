@@ -159,7 +159,7 @@ The Minimum Viable Product (MVP) provides the core functionality needed for a us
 [Team Working Agreement as Word Document](https://github.com/Resilient-LLM-Gateway-Team-2/llm-gateway/blob/main/docs/Team_Working_Agreement.docx?raw=true)
 
 ### Architecture Diagram
-[System Architecture Diagram](url) | [Entity Relationship Diagram](url)
+[System Architecture Diagram](https://github.com/user-attachments/files/27261107/System.Architecture.pdf) | [Entity Relationship Diagram](url)
 
 ---
 
