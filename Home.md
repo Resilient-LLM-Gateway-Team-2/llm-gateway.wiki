@@ -1,3 +1,6 @@
+### Project Description
+[View Project Description as PDF](url)
+
 ## 🚀 Project Overview
 
 The **Resilient LLM Gateway** is a production-grade, unified REST API middleware designed to sit in front of multiple Large Language Model providers such as OpenAI and Anthropic.
@@ -268,6 +271,8 @@ The goal of Sprint 2 was to build **observability, security, and the user-facing
 ![Landing Page](https://raw.githubusercontent.com/Resilient-LLM-Gateway-Team-2/llm-gateway/main/sprint-2-ss1.jpeg)
 
 #### Admin Sign-In Page
+[Team-2_Project Description.pdf](https://github.com/user-attachments/files/27251759/Team-2_Project.Description.pdf)
+
 ![Admin Sign-In](https://raw.githubusercontent.com/Resilient-LLM-Gateway-Team-2/llm-gateway/main/sprint-2-ss2.jpeg)
 
 #### Admin Dashboard and Chat Window
@@ -298,7 +303,9 @@ The goal of Sprint 2 was to build **observability, security, and the user-facing
 - Define clearer acceptance criteria before sprint begins
 - Schedule mid-sprint internal reviews to catch issues early
 - Improve time estimates by breaking tasks into smaller subtasks
-- Implement stricter GitHub workflow and branching practices
+- Implement stricter GitHub workflow and branch
+[Team-2_Project Description.pdf](https://github.com/user-attachments/files/27251597/Team-2_Project.Description.pdf)
+ing practices
 - Assign a dedicated reviewer for pull requests each week
 
 ---
