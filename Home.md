@@ -1,5 +1,5 @@
 ### Project Description
-[View Project Description as PDF](https://github.com/user-attachments/files/27251771/Team-2_Project.Description.pdf)
+[View Project Description as PDF](https://github.com/user-attachments/files/27251771/Team-2_Project.Description.pdf) | [View Project Description as Word](url)
 
 ## 🚀 Project Overview
 
@@ -41,6 +41,8 @@ Authentication & Rate Limiting (Redis)
         ▼
 Routing & Policy Engine
         │
+[Team-2_Project Description.docx](https://github.com/user-attachments/files/27251890/Team-2_Project.Description.docx)
+
         ▼
 Provider Adapter Layer
         │
