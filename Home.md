@@ -1,5 +1,5 @@
 ### Project Description
-[View Project Description as PDF](url)
+[View Project Description as PDF](https://github.com/user-attachments/files/27251771/Team-2_Project.Description.pdf)
 
 ## 🚀 Project Overview
 
