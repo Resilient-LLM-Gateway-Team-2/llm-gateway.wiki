@@ -105,6 +105,9 @@ If the selected provider fails, the router automatically switches to a fallback 
 
 ---
 
+## Front-end Design
+<img width="1218" height="1280" alt="WhatsApp Image 2026-05-01 at 12 46 37 PM" src="https://github.com/user-attachments/assets/742ddaa6-589e-4d52-8178-a9007db4f031" />
+
 ## 📐 MVP
 
 The Minimum Viable Product (MVP) provides the core functionality needed for a usable LLM Gateway system:
