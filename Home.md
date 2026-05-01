@@ -82,6 +82,11 @@ The system is organized into multiple layers:
 | **Provider Layer** | OpenAI, Gemini, Anthropic, MockProvider |
 | **Data Layer** | PostgreSQL for logging and analytics |
 
+## Front-end Design
+<img width="1218" height="1280" alt="WhatsApp Image 2026-05-01 at 12 46 37 PM" src="https://github.com/user-attachments/assets/742ddaa6-589e-4d52-8178-a9007db4f031" /> 
+<img width="1280" height="1280" alt="WhatsApp Image 2026-05-01 at 12 46 37 PM (1)" src="https://github.com/user-attachments/assets/42fe910f-e0ff-4afa-9949-97e21377a563" />
+
+
 ### Provider Selection Strategy
 
 Routing is determined based on task type, cost, and latency:
@@ -105,8 +110,6 @@ If the selected provider fails, the router automatically switches to a fallback 
 
 ---
 
-## Front-end Design
-<img width="1218" height="1280" alt="WhatsApp Image 2026-05-01 at 12 46 37 PM" src="https://github.com/user-attachments/assets/742ddaa6-589e-4d52-8178-a9007db4f031" />
 
 ## 📐 MVP
 
