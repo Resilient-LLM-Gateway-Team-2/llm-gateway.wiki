@@ -1,4 +1,4 @@
-# Resilient LLM-Gateway - Pace University Capstone Projec
+# Resilient LLM-Gateway - Pace University Capstone Project
 
 ---
 
