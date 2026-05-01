@@ -85,7 +85,10 @@ The system is organized into multiple layers:
 ## Front-end Design
 <img width="1218" height="1280" alt="WhatsApp Image 2026-05-01 at 12 46 37 PM" src="https://github.com/user-attachments/assets/742ddaa6-589e-4d52-8178-a9007db4f031" /> 
 <img width="1280" height="1280" alt="WhatsApp Image 2026-05-01 at 12 46 37 PM (1)" src="https://github.com/user-attachments/assets/42fe910f-e0ff-4afa-9949-97e21377a563" />
-
+The front-end of the Resilient LLM-Gateway web application is designed using JavaScript and ReactJS, a popular framework for building web applications. The front-end design includes the following components:
+1. Website Landing Page
+2. Admin Dashboard
+3. User Dashboard
 
 ### Provider Selection Strategy
 
