@@ -61,14 +61,7 @@ PostgreSQL (Token & Cost Tracking)
 
 ## 🛠 Languages & Tools
 
-**Backend:** Python, FastAPI, OpenAI API, Google Gemini API, Anthropic API, PostgreSQL, Redis, Docker, SQLAlchemy
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original-wordmark.svg" />
-  
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-plain-wordmark.svg" />
-                  
-
-          
+**Backend:** Python, FastAPI, OpenAI API, Google Gemini API, Anthropic API, PostgreSQL, Redis, Docker, SQLAlchemy          
 
 **Frontend:** HTML, CSS, JavaScript, React.js, Fetch API / Axios
 
