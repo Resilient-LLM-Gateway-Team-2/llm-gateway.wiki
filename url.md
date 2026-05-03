@@ -1,2 +1,2 @@
 
-[E-R Diagram.pdf](https://github.com/user-attachments/files/27261143/E-R.Diagram.pdf)
+[Team-2_Technical Paper.pdf](https://github.com/user-attachments/files/27321479/Team-2_Technical.Paper.pdf)
