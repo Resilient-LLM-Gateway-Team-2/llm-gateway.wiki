@@ -184,7 +184,7 @@ The Minimum Viable Product (MVP) provides the core functionality needed for a us
 ### Application Manuals
 
 #### Installation Manual
-[Installation Manual as PDF](url) | [Installation Manual as Word Document](url)
+[Installation Manual as PDF](https://github.com/user-attachments/files/27321531/Team-2.Deployment.Manual.pdf) | [Installation Manual as Word Document](url)
 
 #### API Documentation
 [API Documentation as PDF](url) | [API Documentation as Word Document](url)
