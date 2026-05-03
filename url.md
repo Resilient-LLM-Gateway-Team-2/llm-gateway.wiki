@@ -1,2 +1,3 @@
 
-[Team-2_Technical Paper.pdf](https://github.com/user-attachments/files/27321479/Team-2_Technical.Paper.pdf)
+[Team-2 Deployment Manual.pdf](https://github.com/user-attachments/files/27321531/Team-2.Deployment.Manual.pdf)
+
