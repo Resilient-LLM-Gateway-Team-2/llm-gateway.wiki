@@ -190,7 +190,7 @@ The Minimum Viable Product (MVP) provides the core functionality needed for a us
 [API Documentation as PDF](url) | [API Documentation as Word Document](url)
 
 #### Resilient LLM-Gateway Technical Paper
-[Technical Paper as PDF](url) | [Technical Paper as Word Document](url)
+[Technical Paper as PDF](https://github.com/user-attachments/files/27321479/Team-2_Technical.Paper.pdf) | [Technical Paper as Word Document](url)
 
 ---
 
