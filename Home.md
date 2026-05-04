@@ -199,7 +199,7 @@ The Minimum Viable Product (MVP) provides the core functionality needed for a us
 ### Product Personas
 1. [Persona 1 - Alex Chen](https://github.com/Resilient-LLM-Gateway-Team-2/llm-gateway/blob/main/docs/Product%20Persona%201.pdf) | [Download PDF](https://github.com/user-attachments/files/27252459/Product.Persona.1.pdf)
 2. [Persona 2 - Anthony Blanc](https://github.com/Resilient-LLM-Gateway-Team-2/llm-gateway/blob/main/docs/Product%20Persona%202.pdf)| [Download PDF](https://github.com/user-attachments/files/27252580/Product.Persona.2.pdf)
-3. [Persona 3 - Kate Kim](https://github.com/user-attachments/files/27252659/Product.Persona.3.pdf)
+3. [Persona 3 - Kate Kim](https://github.com/Resilient-LLM-Gateway-Team-2/llm-gateway/blob/main/docs/Product%20Persona%203.pdf) | [Download PDF](https://github.com/user-attachments/files/27252659/Product.Persona.3.pdf)
 
 ### User Stories
 [View User Stories as PDF](url)
