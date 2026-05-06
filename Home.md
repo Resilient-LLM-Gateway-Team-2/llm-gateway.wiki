@@ -187,7 +187,7 @@ The Minimum Viable Product (MVP) provides the core functionality needed for a us
 [Installation Manual as PDF](https://github.com/user-attachments/files/27321531/Team-2.Deployment.Manual.pdf) | [Installation Manual as Word Document](https://github.com/user-attachments/files/27321540/Team-2.Deployment.Manual.docx)
 
 #### API Documentation
-[API Documentation as PDF](https://github.com/user-attachments/files/27447906/API.Documentation.pdf) | [API Documentation as Word Document](url)
+[API Documentation as PDF](https://github.com/user-attachments/files/27447906/API.Documentation.pdf) | [API Documentation as Word Document](https://github.com/user-attachments/files/27447939/API.Documentation.docx)
 
 #### Resilient LLM-Gateway Technical Paper
 [Technical Paper as PDF](https://github.com/user-attachments/files/27321479/Team-2_Technical.Paper.pdf) | [Technical Paper as Word Document](https://github.com/user-attachments/files/27321575/Team-2_Technical.Paper.docx)
