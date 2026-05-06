@@ -127,7 +127,8 @@ The Minimum Viable Product (MVP) provides the core functionality needed for a us
 - Intelligent routing and fallback between providers
 - Admin login page for secure access
 - Admin dashboard with chat interface
-- Basic monitoring (response, latency, token usage)
+- User dashboard with chat interface
+- Monitoring (response, latency, token usage)
 
 ---
 
