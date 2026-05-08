@@ -160,7 +160,7 @@ The Minimum Viable Product (MVP) provides the core functionality needed for a us
 1. [Sprint 0 Completed Tasks](https://github.com/user-attachments/files/25756572/Sprint.0.pdf) 
 2. [Sprint 1 Burndown Charts and Completed Tasks](https://github.com/user-attachments/files/27260554/Sprint.1.Charts_Tasks.pdf)
 3. [Sprint 2 Burndown Charts and Completed Tasks](https://github.com/user-attachments/files/27260834/Sprint.2.Charts_Tasks.pdf)
-4. [Sprint 3 Burndown Charts and Completed Tasks](url)
+4. [Sprint 3 Burndown Charts and Completed Tasks](https://github.com/user-attachments/files/27542468/Sprint3_Tasks_charts.pdf)
 
 ### Retrospectives
 
