@@ -181,7 +181,7 @@ The Minimum Viable Product (MVP) provides the core functionality needed for a us
 ## Resilient LLM-Gateway Final Application Artifacts
 
 ### Final MVP Demo
-[Watch LLM-Gateway Demo](url) | [Click here to download mp4 file](https://github.com/user-attachments/files/27607172/Application.Demo.zip)
+[Watch LLM-Gateway Demo](https://github.com/Resilient-LLM-Gateway-Team-2/llm-gateway/blob/main/docs/Application%20Demo.mp4) | [Click here to download mp4 file](https://github.com/user-attachments/files/27607172/Application.Demo.zip)
 
 ### Application Manuals
 
